@@ -1,0 +1,6 @@
+{
+  "name": "Sedem Pharmacy",
+  "description": "Community NHS and private pharmacy website for Sedem Pharmacy in Liverpool, featuring live Google Maps location details, opening hours, directions, and clinical consultation booking.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
